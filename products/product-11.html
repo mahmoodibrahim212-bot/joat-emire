@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jalabiya | JOAT Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#FFD700;--whatsapp:#25D366;--light:#fff;--radius-lg:16px;--shadow-lg:0 10px 25px rgba(0,0,0,0.25);}
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#0a0a0a 0%,#1a1a1a 100%);color:var(--light);}
+        .container{max-width:1100px;margin:0 auto;padding:20px}
+        .main-header{padding:15px 0}
+        .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--light)}
+        .product-section{padding:40px 0}
+        .product-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+        .product-image{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg)}
+        .product-image img{width:100%;height:420px;object-fit:cover}
+        .product-name{font-size:36px;font-weight:800;margin-bottom:12px}
+        .product-price{font-size:28px;color:var(--primary);font-weight:800;margin-bottom:18px}
+        .product-description{color:#cfcfcf;margin-bottom:20px}
+        .cta-buttons{display:flex;gap:12px;flex-wrap:wrap}
+        .cta-btn{padding:14px 22px;border-radius:50px;border:none;cursor:pointer;font-weight:700}
+        .cta-primary{background:linear-gradient(90deg,var(--whatsapp),#1EBE5F);color:#fff}
+        .cta-secondary{background:linear-gradient(90deg,var(--primary),#b8860b);color:#000}
+        footer{margin-top:40px;text-align:center;color:#9a9a9a}
+    </style>
+</head>
+<body>
+<header class="main-header container">
+    <a href="../index.html" class="logo"><div style="width:48px;height:48px;border-radius:12px;background:#111;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:900">J</div><div style="margin-left:8px"><h1 style="font-size:18px">JOAT</h1></div></a>
+</header>
+<section class="product-section">
+    <div class="container">
+        <div class="product-container">
+            <div class="product-image">
+                <img src="https://media.istockphoto.com/id/505661886/photo/muslim-young-boy-praying-salat.jpg?s=1024x1024&w=is&k=20&c=17shg297R7Ec5no3jvVWwberAduOaS1rLK3qdYqKO20=" alt="Jalabiya">
+            </div>
+            <div class="product-info">
+                <h1 class="product-name">Jalabiya</h1>
+                <div class="product-price">₦22,000</div>
+                <p class="product-description">Traditional jalabiya: modest, comfortable and elegant. Suitable for daily wear and special occasions.</p>
+                <div class="product-details" style="margin-bottom:18px">
+                    <p style="color:#cfcfcf">Material: Premium breathable fabric<br>Available sizes: S, M, L, XL<br>Color: Assorted</p>
+                </div>
+                <div class="cta-buttons">
+                    <button class="cta-btn cta-primary" id="add-cart"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    <a href="tel:+2348141201018" class="cta-btn cta-secondary"><i class="fas fa-phone"></i> Call for Info</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>&copy; 2025 JOAT Marketplace</p>
+</footer>
+<script src="../cart.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function(){
+        const btn = document.getElementById('add-cart');
+        if (!btn) return;
+        btn.addEventListener('click', function(e){
+            e.preventDefault();
+            const name = 'Jalabiya';
+            const price = 22000;
+            const img = document.querySelector('.product-image img').src || '';
+            const id = 11;
+            addToCart({ id, name, price, image: img });
+            alert('Added to cart!');
+        });
+    });
+</script>
+</body>
+</html>

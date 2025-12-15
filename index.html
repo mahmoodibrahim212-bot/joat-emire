@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOAT Marketplace | Premium Black & Gold Shopping</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Nigeria's premium black & gold marketplace. Luxury products across all categories. WhatsApp orders: 0814 120 1018">
+    <meta name="keywords" content="JOAT, black gold marketplace, luxury shopping Nigeria, premium products, WhatsApp shopping">
+    <meta name="author" content="JOAT Marketplace - Jack of All Trades">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/shopping-bag.png">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== BLACK & GOLD DESIGN SYSTEM ===== */
+        :root {
+            --primary: #FFD700;       /* Gold */
+            --primary-dark: #D4AF37;  /* Dark Gold */
+            --secondary: #000000;     /* Black */
+            --accent: #B8860B;        /* Old Gold */
+            --danger: #C41E3A;
+            --light: #FFFFFF;
+            --dark: #111827;
+            --gray-50: #F5F5F5;
+            --gray-100: #E5E5E5;
+            --gray-200: #D4D4D4;
+            --gray-300: #A3A3A3;
+            --gray-500: #737373;
+            --gray-700: #404040;
+            --whatsapp: #25D366;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.2);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.25);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== ANNOUNCEMENT BAR ===== */
+        .announcement-bar {
+            background: linear-gradient(90deg, var(--secondary), #222222);
+            color: var(--primary);
+            padding: 10px 0;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1001;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .announcement-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .announcement-tag {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 4px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 12px;
+            animation: pulse 2s infinite;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        /* ===== HEADER ===== */
+        .main-header {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            transform: translateY(-2px);
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--secondary), #222222);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 32px;
+            border: 2px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                transparent,
+                rgba(255, 215, 0, 0.1),
+                transparent
+            );
+            transform: rotate(45deg);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 900;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .logo-text p {
+            font-size: 12px;
+            color: var(--gray-300);
+            font-style: italic;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .whatsapp-header-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(90deg, var(--whatsapp), #1EBE5F);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .whatsapp-header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)),
+                        url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(184, 134, 11, 0.1));
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-title span {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        .hero-title span::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 5px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+            z-index: -1;
+            border-radius: inherit;
+        }
+
+        .cta-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.5s;
+            z-index: -1;
+        }
+
+        .cta-btn:hover::after {
+            left: 100%;
+        }
+
+        .cta-primary {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 215, 0, 0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* ===== BENEFITS SECTION ===== */
+        .benefits-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--light);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            color: var(--gray-300);
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent, rgba(255, 215, 0, 0.05), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .benefit-card:hover::before {
+            transform: translateX(100%);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .benefit-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 30px;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+        }
+
+        .benefit-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--light);
+        }
+
+        .benefit-text {
+            color: var(--gray-300);
+        }
+
+        /* ===== CATEGORIES SECTION ===== */
+        .categories-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0a0a0a 0%, #111111 100%);
+        }
+
+        /* ===== CATEGORY FILTER ===== */
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--gray-300);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+        }
+
+        /* ===== PRODUCT GRID ===== */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .product-image {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(45deg, #222222, #333333);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3);
+            z-index: 2;
+        }
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-category {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--light);
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .product-description {
+            color: var(--gray-300);
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .whatsapp-product-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: linear-gradient(90deg, var(--whatsapp), #1EBE5F);
+            color: white;
+            padding: 12px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .whatsapp-product-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        /* ===== MISSION SECTION ===== */
+        .mission-section {
+            background: linear-gradient(135deg, var(--secondary), #111111);
+            color: var(--light);
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-top: 1px solid rgba(255, 215, 0, 0.1);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .mission-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1600&q=20');
+            background-size: cover;
+            opacity: 0.05;
+        }
+
+        .mission-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .mission-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+
+        .mission-text {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: var(--gray-300);
+        }
+
+        .mission-quote {
+            font-style: italic;
+            font-size: 20px;
+            padding: 20px;
+            background: rgba(255, 215, 0, 0.05);
+            border-radius: var(--radius-lg);
+            border-left: 4px solid var(--primary);
+            margin: 40px 0;
+            color: var(--light);
+            backdrop-filter: blur(10px);
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 24px;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+        }
+
+        .contact-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--light);
+        }
+
+        .contact-info {
+            color: var(--gray-300);
+            margin-bottom: 20px;
+        }
+
+        /* ===== WHATSAPP FLOAT BUTTON ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(90deg, var(--whatsapp), #1EBE5F);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            transition: var(--transition);
+            animation: float 3s ease-in-out infinite;
+            border: 2px solid white;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        /* ===== FOOTER ===== */
+        .main-footer {
+            background: #000000;
+            color: var(--light);
+            padding: 60px 0 30px;
+            position: relative;
+            border-top: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--primary);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: var(--gray-300);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light);
+            text-decoration: none;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--secondary);
+            transform: translateY(-3px);
+            border-color: var(--primary);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray-500);
+            font-size: 14px;
+        }
+
+        .copyright span {
+            color: var(--primary);
+        }
+
+        /* ===== LOADING STATE ===== */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 215, 0, 0.2);
+            border-top: 3px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 36px;
+            }
+            .section-title {
+                font-size: 36px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-title {
+                font-size: 28px;
+            }
+            .hero-subtitle {
+                font-size: 16px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .stagger-delay-1 { animation-delay: 0.1s; }
+        .stagger-delay-2 { animation-delay: 0.2s; }
+        .stagger-delay-3 { animation-delay: 0.3s; }
+        .stagger-delay-4 { animation-delay: 0.4s; }
+
+        /* ===== SCROLL PROGRESS ===== */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 1002;
+            transition: width 0.3s ease;
+        }
+
+        /* ===== GLOW EFFECT ===== */
+        .glow {
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <div class="announcement-content">
+                <span class="announcement-tag">⚡ FLASH SALE</span>
+                <span>
+                    <i class="fas fa-shipping-fast"></i>
+                    FREE DELIVERY ON ORDERS ABOVE ₦50,000
+                </span>
+                <span>
+                    <i class="fas fa-clock"></i>
+                    SAME-DAY DELIVERY IN LAGOS
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon">J</div>
+                    <div class="logo-text">
+                        <h1>JOAT</h1>
+                        <p>JACK OF ALL TRADES</p>
+                    </div>
+                </a>
+                
+                <div class="header-cta">
+                    <a href="#products" class="filter-btn">
+                        <i class="fas fa-th-large"></i> Shop Now
+                    </a>
+                    <a href="cart.html" id="header-cart-btn" class="whatsapp-header-btn">
+                        <i class="fas fa-shopping-cart"></i> Cart <span id="cart-count" class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Luxury Shopping <span>In Black & Gold</span></h1>
+                <p class="hero-subtitle">
+                    Nigeria's most exclusive black & gold marketplace. Premium products across all categories, 
+                    delivered with the elegance and sophistication you deserve.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Premium Products</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Fast Delivery</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Authentic</div>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#products" class="cta-btn cta-primary">
+                        <i class="fas fa-crown"></i> Shop Luxury
+                    </a>
+                    <a href="https://wa.me/2348141201018?text=Hi%20JOAT!%20I%20need%20a%20personal%20shopping%20consultant." 
+                       class="cta-btn cta-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> VIP Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose JOAT?</h2>
+                <p class="section-subtitle">Experience luxury shopping redefined</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in stagger-delay-1">
+                    <div class="benefit-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="benefit-title">Premium Quality</h3>
+                    <p class="benefit-text">Only authentic, high-end products. We curate the best for our elite customers.</p>
+                </div>
+                
+                <div class="benefit-card fade-in stagger-delay-2">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="benefit-title">Express Delivery</h3>
+                    <p class="benefit-text">Same-day delivery in Lagos. Nationwide express shipping with real-time tracking.</p>
+                </div>
+                
+                <div class="benefit-card fade-in stagger-delay-3">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="benefit-title">VIP Support</h3>
+                    <p class="benefit-text">Dedicated WhatsApp concierge 24/7. Personal shopping advice and styling.</p>
+                </div>
+                
+                <div class="benefit-card fade-in stagger-delay-4">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="benefit-title">Secure Shopping</h3>
+                    <p class="benefit-text">Safe transactions, discreet packaging, and hassle-free returns for your peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Luxury Collection</h2>
+                <p class="section-subtitle">Click any product to view its product page</p>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" onclick="filterProducts('all')">
+                    <i class="fas fa-crown"></i> All Luxury
+                </button>
+                <button class="filter-btn" onclick="filterProducts('clothing')">
+                    <i class="fas fa-tshirt"></i> Premium Fashion
+                </button>
+                <button class="filter-btn" onclick="filterProducts('electronics')">
+                    <i class="fas fa-mobile-alt"></i> Electronics
+                </button>
+                <button class="filter-btn" onclick="filterProducts('fragrances')">
+                    <i class="fas fa-spray-can"></i> Fragrances
+                </button>
+                <button class="filter-btn" onclick="filterProducts('sports')">
+                    <i class="fas fa-futbol"></i> Sports Gear
+                </button>
+                <button class="filter-btn" onclick="filterProducts('home')">
+                    <i class="fas fa-home"></i> Home Luxury
+                </button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsContainer">
+                <!-- Products loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-content fade-in">
+                <h2 class="mission-title">The JOAT Ethos</h2>
+                <p class="mission-text">
+                    Founded by Ibrahim Mahmood Umar, JOAT — Jack of All Trades — represents more than commerce.
+                    It's a commitment to excellence, diversity, and ethical business in every category we touch.
+                </p>
+                <p class="mission-text">
+                    From luxury fashion to premium electronics, we bridge worlds with quality and integrity.
+                    Our black & gold aesthetic symbolizes our dedication to sophistication and value.
+                </p>
+                <div class="mission-quote">
+                    "JOAT stands for versatility with excellence. We don't just sell products; we deliver experiences.
+                    Every transaction is built on trust, quality, and mutual respect."
+                </div>
+                <a href="https://wa.me/2348141201018?text=Hi%20JOAT!%20I%20appreciate%20your%20ethos%20and%20want%20to%20learn%20more%20about%20your%20products." 
+                   class="cta-btn cta-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Connect With Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact JOAT</h2>
+                <p class="section-subtitle">Multiple luxury channels for our esteemed clients</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card fade-in">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="contact-title">WhatsApp Luxury Line</h3>
+                    <p class="contact-info">Instant ordering & VIP support</p>
+                    <a href="#" class="whatsapp-product-btn" onclick="alert('Added to cart!'); return false;">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </a>
+                </div>
+
+                <div class="contact-card fade-in">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="contact-title">VIP Hotline</h3>
+                    <p class="contact-info">Direct consultation with our team</p>
+                    <a href="tel:+2348141201018" class="whatsapp-product-btn" 
+                       style="background: linear-gradient(90deg, var(--primary), var(--accent)); color: var(--secondary);">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+
+                <div class="contact-card fade-in">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-title">Executive Email</h3>
+                    <p class="contact-info">For corporate & bulk orders</p>
+                    <a href="mailto:joat8141@gmail.com?subject=Luxury%20Inquiry%20-%20JOAT%20Marketplace" 
+                       class="whatsapp-product-btn" 
+                       style="background: linear-gradient(90deg, #333333, #555555);">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </a>
+                </div>
+
+                <div class="contact-card fade-in">
+                    <div class="contact-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="contact-title">Bespoke Requests</h3>
+                    <p class="contact-info">Custom orders & special finds</p>
+                    <a href="cart.html" class="whatsapp-product-btn" style="background: linear-gradient(90deg, var(--danger), #9B111E);">
+                        <i class="fas fa-plus-circle"></i> Request Luxury Items
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>JOAT Marketplace</h3>
+                    <p style="color: var(--gray-300); margin-bottom: 20px; line-height: 1.6;">
+                        Nigeria's premier black & gold marketplace. Luxury products, VIP service, 
+                        and seamless shopping across all categories.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Luxury Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products" onclick="filterProducts('clothing')"><i class="fas fa-chevron-right"></i> Premium Fashion</a></li>
+                        <li><a href="#products" onclick="filterProducts('electronics')"><i class="fas fa-chevron-right"></i> Luxury Electronics</a></li>
+                        <li><a href="#products" onclick="filterProducts('fragrances')"><i class="fas fa-chevron-right"></i> Designer Fragrances</a></li>
+                        <li><a href="#products" onclick="filterProducts('home')"><i class="fas fa-chevron-right"></i> Home Luxury</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Access</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Luxury Collection</a></li>
+                        <li><a href="#mission"><i class="fas fa-chevron-right"></i> Our Ethos</a></li>
+                        <li><a href="cart.html" target="_blank"><i class="fas fa-chevron-right"></i> VIP Order</a></li>
+                        <li><a href="tel:+2348141201018"><i class="fas fa-chevron-right"></i> Hotline: 0814 120 1018</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Founder's Note</h3>
+                    <p style="color: var(--gray-300); line-height: 1.6; font-style: italic;">
+                        "JOAT — where excellence meets versatility. 
+                        Every product is curated with the sophistication our clients deserve."
+                        <br><br>
+                        <strong style="color: var(--primary);">- Ibrahim Mahmood Umar</strong>
+                    </p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 <span>JOAT</span> Marketplace. All rights reserved. | "Luxury in Black & Gold"</p>
+                <p style="margin-top: 10px; font-size: 12px; opacity: 0.8;">JACK OF ALL TRADES | Premium Multi-Category Luxury Marketplace</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Button -->
+    <a href="cart.html" class="whatsapp-float">
+        <i class="fas fa-shopping-cart"></i>
+    </a>
+
+    <script src="cart.js"></script>
+    <script>
+        // ===== ENHANCED PRODUCT DATA WITH YOUR REQUESTED IMAGES =====
+        const products = [
+            // ===== FRAGRANCES - BODY SPRAYS =====
+            {
+                id: 1,
+                name: "Premium Body Spray Collection",
+                category: "fragrances",
+                description: "Long-lasting body sprays in various refreshing scents for men & women.",
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80",
+                badge: "BESTSELLER",
+                price: 12500
+            },
+            {
+                id: 2,
+                name: "Luxury Deodorant & Body Spray Set",
+                category: "fragrances",
+                description: "Premium deodorant and body spray combo set for all-day freshness.",
+                image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80",
+                badge: "NEW",
+                price: 18000
+            },
+            // ===== CLOTHING =====
+            {
+                id: 3,
+                name: "Designer Luxury Abayas",
+                category: "clothing",
+                description: "Elegant embroidered abayas with premium fabrics and intricate designs.",
+                image: "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80",
+                badge: "LUXURY",
+                price: 45000
+            },
+            {
+                id: 4,
+                name: "Men's Premium Formal Wear",
+                category: "clothing",
+                description: "High-quality formal shirts and trousers for sophisticated gentlemen.",
+                image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+                badge: "PREMIUM",
+                price: 35000
+            },
+            // ===== ELECTRONICS =====
+            {
+                id: 5,
+                name: "Latest Smartphone Collection",
+                category: "electronics",
+                description: "Newest iPhone and Android models with warranty and premium accessories.",
+                image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+                badge: "HOT",
+                price: 450000
+            },
+            {
+                id: 6,
+                name: "Smart Watch Series",
+                category: "electronics",
+                description: "Premium smart watches with fitness tracking and luxury finishes.",
+                image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=80",
+                badge: "SMART",
+                price: 85000
+            },
+            // ===== SPORTS - FOOTBALL JERSEYS =====
+            {
+                id: 7,
+                name: "FC Barcelona Jersey 2023",
+                category: "sports",
+                description: "Official FC Barcelona home jersey - authentic with player names available.",
+                image: "https://images.unsplash.com/photo-1764116679116-759d9e02c88d?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                badge: "BARCA",
+                price: 22000
+            },
+            {
+                id: 8,
+                name: "Chelsea FC Jersey 2023",
+                category: "sports",
+                description: "Official Chelsea FC away jersey - premium quality with customization.",
+                image: "https://images.unsplash.com/photo-1628813640706-ca88bcdfb228?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                badge: "CHELSEA",
+                price: 22000
+            },
+            // ===== HOME LUXURY =====
+            {
+                id: 9,
+                name: "Premium Carpets Collection",
+                category: "home",
+                description: "Luxury carpets and rugs for sophisticated home interiors.",
+                image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
+                badge: "LUXURY",
+                price: 65000
+            },
+            {
+                id: 10,
+                name: "Designer Kitchen Set",
+                category: "home",
+                description: "Complete premium kitchen utensils set with luxury packaging.",
+                image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80",
+                badge: "PREMIUM",
+                price: 55000
+            }
+            ,
+            // ===== CLOTHING - JALABIYA =====
+            {
+                id: 11,
+                name: "Jalabiya",
+                category: "clothing",
+                description: "Traditional jalabiya — comfortable, modest and elegant. Perfect for daily wear and special occasions.",
+                image: "https://media.istockphoto.com/id/505661886/photo/muslim-young-boy-praying-salat.jpg?s=1024x1024&w=is&k=20&c=17shg297R7Ec5no3jvVWwberAduOaS1rLK3qdYqKO20=",
+                badge: "TRADITIONAL",
+                price: 22000
+            }
+        ];
+
+        // ===== WEBSITE FUNCTIONALITY =====
+        let currentFilter = 'all';
+
+        function initializeWebsite() {
+            displayProducts();
+            setupEventListeners();
+            setupScrollProgress();
+        }
+
+        function displayProducts() {
+            const container = document.getElementById('productsContainer');
+            container.innerHTML = '';
+            
+            // Show loading state
+            container.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 40px;"><div class="loading"></div><p style="color: var(--gray-300); margin-top: 20px;">Loading Luxury Collection...</p></div>';
+            
+            // Simulate loading for better UX
+            setTimeout(() => {
+                container.innerHTML = '';
+                
+                // Filter products
+                let filteredProducts = products;
+                if (currentFilter !== 'all') {
+                    filteredProducts = products.filter(p => p.category === currentFilter);
+                }
+                
+                // Display products
+                filteredProducts.forEach((product, index) => {
+                    const card = document.createElement('div');
+                    card.className = `product-card fade-in`;
+                    card.style.animationDelay = `${index * 0.1}s`;
+                    
+                    const categoryIcon = {
+                        'clothing': 'fas fa-crown',
+                        'electronics': 'fas fa-mobile-alt',
+                        'fragrances': 'fas fa-spray-can',
+                        'home': 'fas fa-home',
+                        'sports': 'fas fa-futbol'
+                    }[product.category] || 'fas fa-gem';
+                    
+                    card.innerHTML = `
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.name}"
+                                 onerror="this.src='https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80'">
+                            ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                        </div>
+                        <div class="product-content">
+                            <span class="product-category">
+                                <i class="${categoryIcon}"></i> ${product.category.toUpperCase()}
+                            </span>
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-description">${product.description}</p>
+                            <div style="margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between;">
+                                <span style="font-size: 24px; font-weight: 700; color: var(--primary);">₦${product.price.toLocaleString()}</span>
+                            </div>
+                            <div class="product-actions">
+                                <a href="products/product-${product.id}.html" 
+                                   class="whatsapp-product-btn">
+                                    <i class="fas fa-eye"></i> View Product
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                    
+                    container.appendChild(card);
+                });
+                
+                // If no products found
+                if (filteredProducts.length === 0) {
+                    container.innerHTML = `
+                        <div style="grid-column: 1/-1; text-align: center; padding: 60px;">
+                            <i class="fas fa-gem" style="font-size: 60px; color: var(--primary); margin-bottom: 20px;"></i>
+                            <h3 style="color: var(--light); margin-bottom: 10px;">Exclusive Category Coming Soon</h3>
+                            <p style="color: var(--gray-300); margin-bottom: 30px;">This luxury category is being curated. Contact us for bespoke requests.</p>
+                            <a href="#cart" 
+                               class="whatsapp-product-btn" style="width: auto; padding: 12px 30px;">
+                                <i class="fas fa-shopping-cart"></i> Request Luxury Items
+                            </a>
+                        </div>
+                    `;
+                }
+            }, 800);
+        }
+
+        function filterProducts(category) {
+            currentFilter = category;
+            
+            // Update active button
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Display filtered products
+            displayProducts();
+            
+            // Smooth scroll to products section
+            setTimeout(() => {
+                document.getElementById('products').scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }, 300);
+        }
+
+        function setupEventListeners() {
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        function setupScrollProgress() {
+            window.addEventListener('scroll', function() {
+                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (winScroll / height) * 100;
+                document.querySelector('.scroll-progress').style.width = scrolled + '%';
+            });
+        }
+
+        // Initialize website when DOM loads
+        document.addEventListener('DOMContentLoaded', initializeWebsite);
+
+        // Console welcome message
+        console.log('%c⚜️ JOAT LUXURY %c- Black & Gold Marketplace', 
+            'background: linear-gradient(90deg, #000000, #FFD700); color: #FFD700; padding: 10px 20px; border-radius: 5px; font-weight: bold; border: 1px solid #FFD700;',
+            'color: #FFD700; font-weight: bold;');
+        console.log('%cVIP Hotline: 0814 120 1018', 'color: #FFD700; font-weight: bold;');
+        console.log('%cPremium shopping experience loaded successfully!', 'color: #10B981;');
+    </script>
+</body>
+</html>

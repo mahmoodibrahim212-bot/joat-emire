@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Barcelona Jersey 2023 | JOAT Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FFD700;
+            --primary-dark: #D4AF37;
+            --secondary: #000000;
+            --accent: #B8860B;
+            --light: #FFFFFF;
+            --gray-300: #A3A3A3;
+            --gray-500: #737373;
+            --whatsapp: #25D366;
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.25);
+            --radius-lg: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .main-header {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            transform: translateY(-2px);
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary), #222222);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 28px;
+            border: 2px solid var(--primary);
+        }
+
+        .logo-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 900;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .back-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+        }
+
+        .product-section {
+            padding: 60px 0;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .product-category {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--primary);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .product-price {
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.1);
+            padding: 10px 20px;
+            border-radius: 12px;
+            border: 2px solid var(--primary);
+        }
+
+        .product-name {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--light);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .product-description {
+            font-size: 18px;
+            color: var(--gray-300);
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .product-details {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .detail-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .detail-content h4 {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--light);
+        }
+
+        .detail-content p {
+            color: var(--gray-300);
+            font-size: 14px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            flex: 1;
+            min-width: 200px;
+            padding: 18px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-primary {
+            background: linear-gradient(90deg, var(--whatsapp), #1EBE5F);
+            color: white;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4);
+        }
+
+        .cta-secondary {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: var(--secondary);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .cta-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 215, 0, 0.4);
+        }
+
+        .main-footer {
+            background: #000000;
+            color: var(--light);
+            padding: 40px 0 20px;
+            border-top: 1px solid rgba(255, 215, 0, 0.1);
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            color: var(--gray-300);
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        @media(max-width:768px) {
+            .product-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .product-name {
+                font-size: 28px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .cta-btn {
+                min-width: auto;
+            }
+
+            .header-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content"><a href="../index.html" class="logo">
+                    <div class="logo-icon">J</div>
+                    <div class="logo-text">
+                        <h1>JOAT</h1>
+                    </div>
+                </a><a href="../index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Shop</a></div>
+        </div>
+    </header>
+    <section class="product-section">
+        <div class="container">
+            <div class="product-container">
+                <div class="product-image"><img
+                        src="https://images.unsplash.com/photo-1764116679116-759d9e02c88d?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="FC Barcelona Jersey 2023"></div>
+                <div class="product-info"><span class="product-badge">BARCA</span><span class="product-category"><i
+                            class="fas fa-futbol"></i> SPORTS</span>
+                    <h1 class="product-name">FC Barcelona Jersey 2023</h1>
+                    <div class="product-price">₦22,000</div>
+                    <p class="product-description">Official FC Barcelona home jersey - authentic with player names
+                        available. Wear the colors of one of football's greatest clubs.</p>
+                    <div class="product-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-check-circle"></i></div>
+                            <div class="detail-content">
+                                <h4>Authentic & Premium</h4>
+                                <p>100% genuine products with verified authenticity</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-shipping-fast"></i></div>
+                            <div class="detail-content">
+                                <h4>Fast Delivery</h4>
+                                <p>Same-day delivery in Lagos, nationwide shipping available</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="detail-content">
+                                <h4>Secure Transaction</h4>
+                                <p>Safe payment methods with secure packaging</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fas fa-redo"></i></div>
+                            <div class="detail-content">
+                                <h4>Easy Returns</h4>
+                                <p>Hassle-free returns within 7 days of delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-buttons"><a href="#" class="cta-btn cta-primary"
+                            onclick="alert('Added to cart!'); return false;"><i class="fas fa-shopping-cart"></i> Add to
+                            Cart</a><a href="tel:+2348141201018" class="cta-btn cta-secondary"><i
+                                class="fas fa-phone"></i> Call for Info</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 <span style="color:var(--primary);">JOAT</span> Marketplace. All rights reserved. |
+                    "Luxury in Black & Gold"</p>
+                <div class="social-links"><a href="https://wa.me/2348141201018" class="social-link" target="_blank"><i
+                            class="fab fa-whatsapp"></i></a><a href="#" class="social-link"><i
+                            class="fab fa-instagram"></i></a><a href="#" class="social-link"><i
+                            class="fab fa-facebook-f"></i></a></div>
+                <p style="margin-top:15px;font-size:12px;">JACK OF ALL TRADES | Premium Multi-Category Luxury
+                    Marketplace</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../cart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            const btn = document.querySelector('.cta-primary');
+            if (!btn) return;
+            btn.addEventListener('click', function(e){
+                e.preventDefault();
+                const name = (document.querySelector('.product-name')||{}).innerText || '';
+                const priceText = (document.querySelector('.product-price')||{}).innerText || '';
+                const price = Number((priceText.replace(/[^0-9]/g,'')) || 0);
+                const img = (document.querySelector('.product-image img')||{}).src || '';
+                let id = 7; try { id = Number(window.location.pathname.match(/product-(\d+)\.html/)[1]); } catch(e){}
+                addToCart({ id, name, price, image: img });
+            });
+        });
+    </script>
+</body>
+
+</html>
